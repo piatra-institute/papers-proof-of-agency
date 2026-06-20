@@ -1,0 +1,738 @@
+{
+  "params": {
+    "n": 8000,
+    "reward": 1.0,
+    "learn": 0.7,
+    "q_ai": 0.92,
+    "substitutability": 0.85,
+    "viva_penalty": 1.2,
+    "viva_time": 5.0,
+    "secure_time": 25.0,
+    "noise": 0.07,
+    "seed": 80240
+  },
+  "collapse": {
+    "by_capability": [
+      {
+        "ai_capability": 0.5,
+        "validity": 0.8956392586856576,
+        "substitution_rate": 0.08325,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.52,
+        "validity": 0.8827660576054651,
+        "substitution_rate": 0.094625,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.54,
+        "validity": 0.8674456010101853,
+        "substitution_rate": 0.105625,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.56,
+        "validity": 0.8504047460452088,
+        "substitution_rate": 0.117375,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.58,
+        "validity": 0.8299927966070328,
+        "substitution_rate": 0.131875,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.6,
+        "validity": 0.8067963150316123,
+        "substitution_rate": 0.148875,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.62,
+        "validity": 0.7833888684916952,
+        "substitution_rate": 0.1635,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.64,
+        "validity": 0.753689676471241,
+        "substitution_rate": 0.183,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.66,
+        "validity": 0.7208797167518536,
+        "substitution_rate": 0.2035,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.6799999999999999,
+        "validity": 0.6872391266198256,
+        "substitution_rate": 0.2225,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.7,
+        "validity": 0.6471250219945324,
+        "substitution_rate": 0.242,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.72,
+        "validity": 0.6036522498549106,
+        "substitution_rate": 0.263,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.74,
+        "validity": 0.560379236224458,
+        "substitution_rate": 0.284125,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.76,
+        "validity": 0.5083294272694256,
+        "substitution_rate": 0.308375,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.78,
+        "validity": 0.45885988479911066,
+        "substitution_rate": 0.333625,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.8,
+        "validity": 0.4117605984849889,
+        "substitution_rate": 0.356,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.8200000000000001,
+        "validity": 0.35757866727872073,
+        "substitution_rate": 0.37975,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.8400000000000001,
+        "validity": 0.3030203610107969,
+        "substitution_rate": 0.40375,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.86,
+        "validity": 0.24781681703634437,
+        "substitution_rate": 0.42675,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.88,
+        "validity": 0.19214726856446307,
+        "substitution_rate": 0.449875,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.9,
+        "validity": 0.1387304388059081,
+        "substitution_rate": 0.476375,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.9199999999999999,
+        "validity": 0.08774838223346546,
+        "substitution_rate": 0.50325,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.94,
+        "validity": 0.0413825703780413,
+        "substitution_rate": 0.531125,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.96,
+        "validity": -0.004777834054675698,
+        "substitution_rate": 0.556,
+        "sampled_rate": 0.0
+      },
+      {
+        "ai_capability": 0.98,
+        "validity": -0.05455056048886618,
+        "substitution_rate": 0.584125,
+        "sampled_rate": 0.0
+      }
+    ],
+    "by_substitutability": [
+      {
+        "substitutability": 0.0,
+        "validity": 0.9545383697609038,
+        "substitution_rate": 0.0,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.04,
+        "validity": 0.9546098273127407,
+        "substitution_rate": 0.00225,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.08,
+        "validity": 0.9547640488374385,
+        "substitution_rate": 0.009125,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.12,
+        "validity": 0.9542136628226958,
+        "substitution_rate": 0.01925,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.16,
+        "validity": 0.9522100306369348,
+        "substitution_rate": 0.03175,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.2,
+        "validity": 0.9485861145253921,
+        "substitution_rate": 0.048125,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.24,
+        "validity": 0.9423380419333969,
+        "substitution_rate": 0.06425,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.28,
+        "validity": 0.9313562986544544,
+        "substitution_rate": 0.08925,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.32,
+        "validity": 0.9156189867540431,
+        "substitution_rate": 0.1155,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.36,
+        "validity": 0.8941496204189285,
+        "substitution_rate": 0.143,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.4,
+        "validity": 0.8654024770801167,
+        "substitution_rate": 0.17325,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.44,
+        "validity": 0.8329371150269844,
+        "substitution_rate": 0.1995,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.48,
+        "validity": 0.7917562173710423,
+        "substitution_rate": 0.229,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.52,
+        "validity": 0.7417212407057914,
+        "substitution_rate": 0.260375,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.56,
+        "validity": 0.6870042107086651,
+        "substitution_rate": 0.290625,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.6,
+        "validity": 0.6223578363511538,
+        "substitution_rate": 0.32375,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.64,
+        "validity": 0.547113006654717,
+        "substitution_rate": 0.355875,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.68,
+        "validity": 0.468152294170459,
+        "substitution_rate": 0.385625,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.72,
+        "validity": 0.38581100540699104,
+        "substitution_rate": 0.412375,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.76,
+        "validity": 0.29742966671108517,
+        "substitution_rate": 0.440125,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.8,
+        "validity": 0.20448797198992175,
+        "substitution_rate": 0.468125,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.84,
+        "validity": 0.11125380979319204,
+        "substitution_rate": 0.496625,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.88,
+        "validity": 0.020602697232147683,
+        "substitution_rate": 0.523375,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.92,
+        "validity": -0.07001228783588798,
+        "substitution_rate": 0.547125,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 0.96,
+        "validity": -0.15890429610700493,
+        "substitution_rate": 0.572125,
+        "sampled_rate": 0.0
+      },
+      {
+        "substitutability": 1.0,
+        "validity": -0.238574106476395,
+        "substitution_rate": 0.5925,
+        "sampled_rate": 0.0
+      }
+    ],
+    "validity_weak_ai": 0.8956392586856576,
+    "validity_strong_ai": 0.08774838223346525,
+    "substitution_strong_ai": 0.50325,
+    "validity_low_substitutability_task": 0.9529362107317857,
+    "collapse_drop": 0.8078908764521924
+  },
+  "detection": {
+    "base_rate_substitution": 0.3,
+    "fpr": 0.08,
+    "tpr_naive": 0.85,
+    "by_evasion": [
+      {
+        "evasion": 0.0,
+        "effective_tpr": 0.85,
+        "precision": 0.819935691318328,
+        "innocents_accused_per_cheat_caught": 0.21960784313725487,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.05,
+        "effective_tpr": 0.8075,
+        "precision": 0.8122380553227158,
+        "innocents_accused_per_cheat_caught": 0.23116615067079463,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.1,
+        "effective_tpr": 0.765,
+        "precision": 0.8038528896672504,
+        "innocents_accused_per_cheat_caught": 0.2440087145969499,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.15000000000000002,
+        "effective_tpr": 0.7224999999999999,
+        "precision": 0.7946837763519707,
+        "innocents_accused_per_cheat_caught": 0.2583621683967705,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.2,
+        "effective_tpr": 0.68,
+        "precision": 0.7846153846153846,
+        "innocents_accused_per_cheat_caught": 0.2745098039215686,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.25,
+        "effective_tpr": 0.6375,
+        "precision": 0.7735085945399394,
+        "innocents_accused_per_cheat_caught": 0.2928104575163399,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.30000000000000004,
+        "effective_tpr": 0.595,
+        "precision": 0.7611940298507462,
+        "innocents_accused_per_cheat_caught": 0.3137254901960784,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.35000000000000003,
+        "effective_tpr": 0.5524999999999999,
+        "precision": 0.7474633596392334,
+        "innocents_accused_per_cheat_caught": 0.33785822021116146,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.4,
+        "effective_tpr": 0.51,
+        "precision": 0.7320574162679426,
+        "innocents_accused_per_cheat_caught": 0.3660130718954248,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.45,
+        "effective_tpr": 0.4675,
+        "precision": 0.7146496815286625,
+        "innocents_accused_per_cheat_caught": 0.39928698752228153,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.5,
+        "effective_tpr": 0.425,
+        "precision": 0.6948228882833788,
+        "innocents_accused_per_cheat_caught": 0.43921568627450974,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.55,
+        "effective_tpr": 0.38249999999999995,
+        "precision": 0.6720351390922401,
+        "innocents_accused_per_cheat_caught": 0.48801742919389984,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.6000000000000001,
+        "effective_tpr": 0.3399999999999999,
+        "precision": 0.6455696202531644,
+        "innocents_accused_per_cheat_caught": 0.5490196078431374,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.65,
+        "effective_tpr": 0.2975,
+        "precision": 0.6144578313253012,
+        "innocents_accused_per_cheat_caught": 0.6274509803921569,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.7000000000000001,
+        "effective_tpr": 0.25499999999999995,
+        "precision": 0.5773584905660377,
+        "innocents_accused_per_cheat_caught": 0.7320261437908497,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.75,
+        "effective_tpr": 0.2125,
+        "precision": 0.5323590814196243,
+        "innocents_accused_per_cheat_caught": 0.8784313725490195,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.8,
+        "effective_tpr": 0.16999999999999996,
+        "precision": 0.4766355140186915,
+        "innocents_accused_per_cheat_caught": 1.0980392156862748,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.8500000000000001,
+        "effective_tpr": 0.12749999999999992,
+        "precision": 0.40583554376657804,
+        "innocents_accused_per_cheat_caught": 1.4640522875817004,
+        "false_accusation_rate_among_honest": 0.08
+      },
+      {
+        "evasion": 0.9,
+        "effective_tpr": 0.08499999999999998,
+        "precision": 0.312883435582822,
+        "innocents_accused_per_cheat_caught": 2.1960784313725497,
+        "false_accusation_rate_among_honest": 0.08
+      }
+    ],
+    "realistic_evasion": 0.7,
+    "realistic_effective_tpr": 0.255,
+    "realistic_precision": 0.5773584905660377,
+    "realistic_innocents_per_catch": 0.7320261437908496,
+    "realistic_flag_rate": 0.1325,
+    "share_of_flags_that_are_innocent": 0.4226415094339623
+  },
+  "agency": {
+    "frontier": [
+      {
+        "sampling_rate": 0.0,
+        "validity": 0.08774838223346525,
+        "substitution_rate": 0.50325,
+        "workload_vs_secure_all": 0.0
+      },
+      {
+        "sampling_rate": 0.025,
+        "validity": 0.1412777649501225,
+        "substitution_rate": 0.455625,
+        "workload_vs_secure_all": 0.005
+      },
+      {
+        "sampling_rate": 0.05,
+        "validity": 0.19776717851755676,
+        "substitution_rate": 0.414625,
+        "workload_vs_secure_all": 0.01
+      },
+      {
+        "sampling_rate": 0.07500000000000001,
+        "validity": 0.2582588559973103,
+        "substitution_rate": 0.372125,
+        "workload_vs_secure_all": 0.015000000000000003
+      },
+      {
+        "sampling_rate": 0.1,
+        "validity": 0.30523670275083,
+        "substitution_rate": 0.331625,
+        "workload_vs_secure_all": 0.02
+      },
+      {
+        "sampling_rate": 0.125,
+        "validity": 0.3691209763489403,
+        "substitution_rate": 0.288625,
+        "workload_vs_secure_all": 0.025
+      },
+      {
+        "sampling_rate": 0.15000000000000002,
+        "validity": 0.4341011979281054,
+        "substitution_rate": 0.25,
+        "workload_vs_secure_all": 0.030000000000000006
+      },
+      {
+        "sampling_rate": 0.17500000000000002,
+        "validity": 0.49433113843106974,
+        "substitution_rate": 0.215625,
+        "workload_vs_secure_all": 0.035
+      },
+      {
+        "sampling_rate": 0.2,
+        "validity": 0.5475927659749368,
+        "substitution_rate": 0.18025,
+        "workload_vs_secure_all": 0.04
+      },
+      {
+        "sampling_rate": 0.225,
+        "validity": 0.5984753747079415,
+        "substitution_rate": 0.150125,
+        "workload_vs_secure_all": 0.045
+      },
+      {
+        "sampling_rate": 0.25,
+        "validity": 0.6666743620921801,
+        "substitution_rate": 0.12225,
+        "workload_vs_secure_all": 0.05
+      },
+      {
+        "sampling_rate": 0.275,
+        "validity": 0.7155590518642078,
+        "substitution_rate": 0.100375,
+        "workload_vs_secure_all": 0.055
+      },
+      {
+        "sampling_rate": 0.30000000000000004,
+        "validity": 0.7584267648417398,
+        "substitution_rate": 0.081375,
+        "workload_vs_secure_all": 0.06000000000000001
+      },
+      {
+        "sampling_rate": 0.325,
+        "validity": 0.8125261155474964,
+        "substitution_rate": 0.061625,
+        "workload_vs_secure_all": 0.065
+      },
+      {
+        "sampling_rate": 0.35000000000000003,
+        "validity": 0.8455051450298736,
+        "substitution_rate": 0.046,
+        "workload_vs_secure_all": 0.07
+      },
+      {
+        "sampling_rate": 0.375,
+        "validity": 0.8767039953276695,
+        "substitution_rate": 0.03325,
+        "workload_vs_secure_all": 0.075
+      },
+      {
+        "sampling_rate": 0.4,
+        "validity": 0.9040010905054966,
+        "substitution_rate": 0.025125,
+        "workload_vs_secure_all": 0.08
+      },
+      {
+        "sampling_rate": 0.42500000000000004,
+        "validity": 0.9265166111288646,
+        "substitution_rate": 0.016,
+        "workload_vs_secure_all": 0.085
+      },
+      {
+        "sampling_rate": 0.45,
+        "validity": 0.9431178245278925,
+        "substitution_rate": 0.00975,
+        "workload_vs_secure_all": 0.09
+      },
+      {
+        "sampling_rate": 0.47500000000000003,
+        "validity": 0.95269964594135,
+        "substitution_rate": 0.0065,
+        "workload_vs_secure_all": 0.095
+      },
+      {
+        "sampling_rate": 0.5,
+        "validity": 0.9605231786921277,
+        "substitution_rate": 0.003625,
+        "workload_vs_secure_all": 0.1
+      },
+      {
+        "sampling_rate": 0.525,
+        "validity": 0.969083523981327,
+        "substitution_rate": 0.00175,
+        "workload_vs_secure_all": 0.105
+      },
+      {
+        "sampling_rate": 0.55,
+        "validity": 0.970822316880852,
+        "substitution_rate": 0.00125,
+        "workload_vs_secure_all": 0.11
+      },
+      {
+        "sampling_rate": 0.5750000000000001,
+        "validity": 0.9730220916880293,
+        "substitution_rate": 0.000125,
+        "workload_vs_secure_all": 0.11500000000000002
+      },
+      {
+        "sampling_rate": 0.6000000000000001,
+        "validity": 0.9742542407394781,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.12000000000000002
+      },
+      {
+        "sampling_rate": 0.625,
+        "validity": 0.9759063960621795,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.125
+      },
+      {
+        "sampling_rate": 0.65,
+        "validity": 0.975806437492327,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.13
+      },
+      {
+        "sampling_rate": 0.675,
+        "validity": 0.9772786488544267,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.135
+      },
+      {
+        "sampling_rate": 0.7000000000000001,
+        "validity": 0.9777609913368405,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.14
+      },
+      {
+        "sampling_rate": 0.7250000000000001,
+        "validity": 0.9788277569329461,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.14500000000000002
+      },
+      {
+        "sampling_rate": 0.75,
+        "validity": 0.9792747757769821,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.15
+      },
+      {
+        "sampling_rate": 0.775,
+        "validity": 0.980247372012207,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.155
+      },
+      {
+        "sampling_rate": 0.8,
+        "validity": 0.981279307957097,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.16
+      },
+      {
+        "sampling_rate": 0.8250000000000001,
+        "validity": 0.9815984602043298,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.165
+      },
+      {
+        "sampling_rate": 0.8500000000000001,
+        "validity": 0.9829716413006331,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.17
+      },
+      {
+        "sampling_rate": 0.875,
+        "validity": 0.9832445574371378,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.175
+      },
+      {
+        "sampling_rate": 0.9,
+        "validity": 0.9848389804185602,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.18
+      },
+      {
+        "sampling_rate": 0.925,
+        "validity": 0.9856171063769467,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.185
+      },
+      {
+        "sampling_rate": 0.9500000000000001,
+        "validity": 0.9863817451842607,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.19
+      },
+      {
+        "sampling_rate": 0.9750000000000001,
+        "validity": 0.9872645406917515,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.195
+      },
+      {
+        "sampling_rate": 1.0,
+        "validity": 0.9880653254030899,
+        "substitution_rate": 0.0,
+        "workload_vs_secure_all": 0.2
+      }
+    ],
+    "validity_no_verification": 0.08774838223346525,
+    "validity_full_verification": 0.9880653254030899,
+    "knee_sampling_rate": 0.325,
+    "knee_validity": 0.8125261155474964,
+    "knee_workload_vs_secure_all": 0.065,
+    "knee_workload_vs_secure_all_pct": 6.5,
+    "knee_substitution_rate": 0.061625,
+    "budget_for_targeted_vs_random": 0.25,
+    "validity_random_at_budget": 0.65950487753201,
+    "validity_targeted_at_budget": 0.9534387922596607,
+    "targeted_advantage": 0.2939339147276506
+  }
+}
