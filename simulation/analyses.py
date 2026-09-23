@@ -117,6 +117,21 @@ def collapse() -> dict:
         r = _validity(pop, Q_AI, float(s), 0.0)
         by_substitutability.append({"substitutability": float(s), **r})
 
+    # validity at phi = 0 is deterministic in s (no sampling draw matters), so
+    # the s at which validity crosses 0.5 is found by bisection rather than read
+    # off the 0.04 grid.
+    def v_of_s(sv: float) -> float:
+        return _validity(pop, Q_AI, sv, 0.0)["validity"]
+    grid_cross = next(r["substitutability"] for r in by_substitutability if r["validity"] < 0.5)
+    lo, hi = grid_cross - (ss[1] - ss[0]), grid_cross
+    for _ in range(50):
+        mid = 0.5 * (lo + hi)
+        if v_of_s(mid) >= 0.5:
+            lo = mid
+        else:
+            hi = mid
+    half_cross = 0.5 * (lo + hi)
+
     pre_ai = _validity(pop, 0.5, SUBST, 0.0)        # weak AI: artifact still valid
     post_ai = _validity(pop, Q_AI, SUBST, 0.0)      # strong AI, substitutable task
     secure = _validity(pop, Q_AI, 0.15, 0.0)        # low-substitutability task survives
@@ -128,6 +143,9 @@ def collapse() -> dict:
         "substitution_strong_ai": post_ai["substitution_rate"],
         "validity_low_substitutability_task": secure["validity"],
         "collapse_drop": pre_ai["validity"] - post_ai["validity"],
+        "half_validity_substitutability_grid": float(grid_cross),
+        "half_validity_substitutability_exact": float(half_cross),
+        "honest_artifact_validity": float(np.corrcoef(pop["c"] + pop["noise"], pop["c"])[0, 1]),
     }
 
 
@@ -167,7 +185,10 @@ def detection() -> dict:
     caught_real = base_rate * tpr_real
     false_real = (1 - base_rate) * fpr
     # adjudication cost: every flag must be reviewed; harm if false accusation
+    # evasion at which precision falls to one half: b*tpr = (1-b)*fpr
+    coin_flip_evasion = 1.0 - (1 - base_rate) * fpr / base_rate / tpr0
     return {
+        "coin_flip_evasion_exact": float(coin_flip_evasion),
         "base_rate_substitution": base_rate,
         "fpr": fpr, "tpr_naive": tpr0,
         "by_evasion": by_evasion,
@@ -204,6 +225,21 @@ def agency() -> dict:
     target = 0.80
     knee = next((f for f in frontier if f["validity"] >= target), frontier[-1])
 
+    # Fine knee. The 0.025 grid above reports the first grid rate reaching 0.80,
+    # and each grid point draws a fresh sampling mask. Here the mask uses common
+    # random numbers (one fixed uniform per student, separate seed) and the rate
+    # is scanned in steps of 0.0005, so the knee is resolved to that step.
+    u = np.random.default_rng(SEED + 1).random(len(pop["c"]))
+
+    def v_crn(ph: float) -> tuple:
+        sub_ = _substitute(pop, Q_AI, SUBST, ph)
+        art_ = np.where(sub_, pop["c"] + SUBST * (Q_AI - pop["c"]), pop["c"] + pop["noise"])
+        est_ = np.where(u < ph, pop["c"] + 0.5 * pop["noise"], art_)
+        return float(np.corrcoef(est_, pop["c"])[0, 1]), float(sub_.mean())
+    fine = np.arange(0.20, 0.45, 0.0005)
+    knee_fine = next(ph for ph in fine if v_crn(float(ph))[0] >= target)
+    kv_fine, ks_fine = v_crn(float(knee_fine))
+
     # targeted verification: spend the same budget but probe the suspicious cases
     # (artifact far above a noisy prior estimate of competence). Compare validity
     # at a fixed sampling budget.
@@ -229,6 +265,10 @@ def agency() -> dict:
         "knee_workload_vs_secure_all": knee["workload_vs_secure_all"],
         "knee_workload_vs_secure_all_pct": round(knee["workload_vs_secure_all"] * 100, 1),
         "knee_substitution_rate": knee["substitution_rate"],
+        "knee_sampling_rate_fine": float(knee_fine),
+        "knee_validity_fine": kv_fine,
+        "knee_substitution_rate_fine": ks_fine,
+        "knee_workload_vs_secure_all_fine": float(knee_fine * VIVA_TIME / SECURE_TIME),
         "budget_for_targeted_vs_random": budget,
         "validity_random_at_budget": validity_random,
         "validity_targeted_at_budget": validity_targeted,

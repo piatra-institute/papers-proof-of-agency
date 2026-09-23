@@ -1,0 +1,17 @@
+{
+  "pdf_sha256": "d4bbf43c43cad6dd88e4869a07c5b33e8b42d4665434816403624b7b9447ccfc",
+  "page_count": 9,
+  "pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "all_pages_inspected": true,
+  "notes": "All 9 pages inspected after the prose revision; figure titles replaced with descriptive ones and the exact crossings marked on each figure. Metadata-only rebuild: the web blurb in metadata.yaml, a hashed build input, changed, so the PDF was re-rendered (574048fafdb2 to d4bbf43c43ca); the rendered text is byte-for-byte identical and no page was re-inspected."
+}

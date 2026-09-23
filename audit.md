@@ -2,6 +2,20 @@
 
 Dated log of editorial passes and verification runs. Newest first.
 
+## 2026-09-23 — prose revision
+
+Prose rewritten against the house standards. Headings: 1. Introduction; 2. Model (new); 3. Results (3.1 Collapse of artifact validity; 3.2 Bayesian limits of detection; 3.3 Verification as a second channel; 3.4 Teaching quality and assignment design); 4. Equity costs of verification; 5. Limitations; 6. Conclusion; Reproducibility (new). Tics: "rather than" 16 -> 0, inline ", not X" 6 -> 0, negate-pivots 2 -> 0, "not X but Y" 5 -> 0, "this paper" 4 -> 0.
+
+Corrections found during the pass:
+  - Half-validity substitutability "near 0.68" was the first point of the 0.04 grid below 0.5 and was not recorded in results.json. Bisection (validity is deterministic in s at phi = 0) gives 0.663; text now 0.66. New fields collapse.half_validity_substitutability_exact / _grid; invariant half_validity_inside_grid_step.
+  - Sampling knee: "about a third ... restores validity to 0.81" was the first 0.025-grid point (0.325) above the 0.80 target, with a fresh random sampling mask at each grid point. A scan in 0.0005 steps with common random numbers gives phi = 0.323, validity 0.800, substitution 0.064, workload 6.46 percent; text now 0.323 / 0.80 / 0.06 / 6.5 percent. New fields agency.knee_*_fine; invariants fine_knee_within_one_grid_step_of_grid_knee and fine_knee_reaches_target.
+  - Detection: "below a coin flip beyond [realistic evasion]" now quantified by the closed form, evasion 0.780 (new field detection.coin_flip_evasion_exact; invariant coin_flip_between_evasion_grid_points). "Almost one innocent accusation for every real catch" -> 0.73 innocents per catch (realistic_innocents_per_catch).
+  - Removed the claim that validity 0.81 is "roughly the level of an unaided pre-AI artifact": an honest artifact has validity 0.95 (new field collapse.honest_artifact_validity) and the weak-AI baseline is 0.90.
+  - The targeted-versus-random comparison (0.95 vs 0.66) is at a 25 percent budget, not at the one-third knee; text and abstract now say so.
+  - Validity at full substitutability is negative (-0.24), now stated instead of "near zero".
+Grid audit: outcome above; the remaining numbers are population statistics at fixed parameters.
+Figure titles replaced with descriptive ones.
+
 ## 2026-06-20 — Initial implementation from seed chat
 Scope: full paper built from `chats/chat.md` (deep-research on the collapse of artifact-based assessment under generative AI) through the PIATRA pipeline.
 Decision: ships a simulation in a NEW frame for the corpus — information theory + Bayesian signal detection + sampling deterrence — to keep the set from sounding like one instrument (distinct from the identification, dynamical-system, genealogy, and agent-based papers).

@@ -41,6 +41,25 @@ def main() -> None:
     print(f"  knee sampling rate            : {a['knee_sampling_rate']:.3f}")
     print(f"  knee validity                 : {a['knee_validity']:.3f}")
     print(f"  knee workload vs secure-all   : {a['knee_workload_vs_secure_all']:.3f}")
+    print(f"  half-validity substitutability: {c['half_validity_substitutability_exact']:.4f} (grid {c['half_validity_substitutability_grid']:.2f})")
+    print(f"  coin-flip evasion (exact)     : {d['coin_flip_evasion_exact']:.4f}")
+    print(f"  knee fine (CRN, step 0.0005)  : {a['knee_sampling_rate_fine']:.4f} validity {a['knee_validity_fine']:.3f} "
+          f"workload {a['knee_workload_vs_secure_all_fine']:.4f} subst {a['knee_substitution_rate_fine']:.3f}")
+    checks = {
+        "half_validity_inside_grid_step":
+            c["half_validity_substitutability_grid"] - 0.04 < c["half_validity_substitutability_exact"]
+            <= c["half_validity_substitutability_grid"],
+        "coin_flip_between_evasion_grid_points":
+            next(r["evasion"] for r in d["by_evasion"] if r["precision"] < 0.5) - 0.05
+            < d["coin_flip_evasion_exact"]
+            <= next(r["evasion"] for r in d["by_evasion"] if r["precision"] < 0.5),
+        "fine_knee_within_one_grid_step_of_grid_knee":
+            abs(a["knee_sampling_rate_fine"] - a["knee_sampling_rate"]) <= 0.05,
+        "fine_knee_reaches_target": a["knee_validity_fine"] >= 0.80,
+    }
+    for k, v in checks.items():
+        print(f"  check {k:<44}: {'PASS' if v else 'FAIL'}")
+    assert all(checks.values()), checks
     print(f"  targeted vs random at {a['budget_for_targeted_vs_random']:.2f}    : "
           f"{a['validity_targeted_at_budget']:.3f} vs {a['validity_random_at_budget']:.3f}")
 

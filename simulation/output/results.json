@@ -326,9 +326,13 @@
     "validity_strong_ai": 0.08774838223346525,
     "substitution_strong_ai": 0.50325,
     "validity_low_substitutability_task": 0.9529362107317857,
-    "collapse_drop": 0.8078908764521924
+    "collapse_drop": 0.8078908764521924,
+    "half_validity_substitutability_grid": 0.68,
+    "half_validity_substitutability_exact": 0.6632820956567238,
+    "honest_artifact_validity": 0.9545383697609038
   },
   "detection": {
+    "coin_flip_evasion_exact": 0.7803921568627451,
     "base_rate_substitution": 0.3,
     "fpr": 0.08,
     "tpr_naive": 0.85,
@@ -730,6 +734,10 @@
     "knee_workload_vs_secure_all": 0.065,
     "knee_workload_vs_secure_all_pct": 6.5,
     "knee_substitution_rate": 0.061625,
+    "knee_sampling_rate_fine": 0.3230000000000001,
+    "knee_validity_fine": 0.8003501931722982,
+    "knee_substitution_rate_fine": 0.063625,
+    "knee_workload_vs_secure_all_fine": 0.06460000000000003,
     "budget_for_targeted_vs_random": 0.25,
     "validity_random_at_budget": 0.65950487753201,
     "validity_targeted_at_budget": 0.9534387922596607,

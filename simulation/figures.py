@@ -20,12 +20,16 @@ def plot_collapse(results: dict, path: str) -> None:
     ax1.plot(qs, sq, color="#b2182b", ls="--", label="substitution rate")
     ax1.set_xlabel("AI capability $q$")
     ax1.set_ylabel("share")
-    ax1.set_title("Validity collapses as AI improves")
+    ax1.set_title("Validity and substitution against AI capability ($s$ = 0.85)", fontsize=9)
     ax1.legend(fontsize=8)
     ax2.plot(ss, vs, color="#2166ac")
+    ax2.axhline(0.5, ls=":", color="#888")
+    ax2.axvline(c["half_validity_substitutability_exact"], ls="--", color="#b2182b",
+                label=f"validity 0.5 at $s$ = {c['half_validity_substitutability_exact']:.2f}")
+    ax2.legend(fontsize=8)
     ax2.set_xlabel("task substitutability $s$")
     ax2.set_ylabel("artifact validity")
-    ax2.set_title("Low-substitutability tasks survive")
+    ax2.set_title("Validity against task substitutability ($q$ = 0.92)", fontsize=9)
     fig.tight_layout(); fig.savefig(path, dpi=150); plt.close(fig)
 
 
@@ -41,7 +45,9 @@ def plot_detection(results: dict, path: str) -> None:
     ax.set_ylim(0, 1)
     ax.set_xlabel("evasion rate among substituters")
     ax.set_ylabel("precision: P(substituted | flagged)")
-    ax.set_title("The detection trap: most flags become innocent")
+    ax.axvline(d["coin_flip_evasion_exact"], ls=":", color="#b2182b",
+               label=f"precision 0.5 at evasion {d['coin_flip_evasion_exact']:.2f}")
+    ax.set_title("Precision of a detector flag against evasion (prevalence 0.30)")
     ax.legend(fontsize=8)
     fig.tight_layout(); fig.savefig(path, dpi=150); plt.close(fig)
 
@@ -54,11 +60,11 @@ def plot_agency(results: dict, path: str) -> None:
     fig, ax = plt.subplots(figsize=(7, 4))
     ax.plot(phi, val, color="#2166ac", label="validity restored")
     ax.plot(phi, work, color="#1a9850", ls="--", label="workload vs secure-all")
-    ax.axvline(a["knee_sampling_rate"], ls=":", color="#b2182b",
-               label=f"knee: sample {a['knee_sampling_rate']:.2f}, "
-                     f"validity {a['knee_validity']:.2f}")
+    ax.axvline(a["knee_sampling_rate_fine"], ls=":", color="#b2182b",
+               label=f"validity 0.80 at $\\phi$ = {a['knee_sampling_rate_fine']:.3f} "
+                     f"(workload {100 * a['knee_workload_vs_secure_all_fine']:.1f}%)")
     ax.set_xlabel("verification sampling rate $\\phi$")
     ax.set_ylabel("share")
-    ax.set_title("A little sampled verification restores most validity")
+    ax.set_title("Validity and workload against verification sampling rate")
     ax.legend(fontsize=8)
     fig.tight_layout(); fig.savefig(path, dpi=150); plt.close(fig)

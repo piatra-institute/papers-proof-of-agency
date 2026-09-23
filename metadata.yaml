@@ -1,14 +1,32 @@
 slug: proof-of-agency
 web_slug: proof-of-agency
-title: "From Proof of Output to Proof of Agency: Educational Assessment After Generative AI"
-header: "From Proof of Output to Proof of Agency"
-created: "2026-06"        # inception month (drives YYYY/MM archive path)
-date: "June 2026"             # publication month, e.g. "May 2026" (shown on web)
+title: 'From Proof of Output to Proof of Agency: Educational Assessment After Generative AI'
+header: From Proof of Output to Proof of Agency
+created: 2026-06
+date: June 2026
 paper_dir: paper
 has_simulation: true
-claims_target: results.json   # results.json | claim-ledger | none
+claims_target: results.json
 repo: git@github.com:piatra-institute/papers-proof-of-agency.git
 github: https://github.com/piatra-institute/papers-proof-of-agency
-status: published             # draft | built | published
-abstract: |-
-  Generative AI did not create a cheating problem in education; it broke an inference. The take-home essay, the problem set, and the coding assignment were never the thing being measured. They were proxies, and the institution read backward from a good artifact to a competent student. AI severs that link, because a good artifact can now be produced whether or not the student is competent, so the crisis is one of assessment validity and attribution rather than of integrity. This paper models the artifact as a measurement channel from a student's latent competence to an observed score, and asks three computable questions. First, when does the proxy collapse? Treating substitution as a rational choice, the artifact's validity, the correlation between the recorded score and true competence, falls from about 0.90 under weak AI to near zero under strong AI on a substitutable task, and the collapse is governed by task substitutability: validity crosses one half at a substitutability near 0.68, so low-substitutability work such as supervised and practical assessment keeps a validity near 0.95 while the open take-home loses almost all of it. Second, can detection save the artifact? No, and the reason is Bayesian: with a detector that flags AI text at a true-positive rate that erodes under cheap evasion and a false-positive rate that does not, at a moderate prevalence the posterior that a flagged student actually substituted is about 0.58 at realistic evasion and below a coin flip beyond it, so roughly 0.42 of accusations fall on the honest while the motivated evade, and enforcement manufactures injustice rather than deterrence. Third, what restores trust? A verification probe, a short viva or a request to modify or explain, measures agency rather than output and is a second channel that substitution cannot fake; because the probe also deters, sampling it on about a third of students restores validity to 0.81 at 6.5 percent of the cost of securely assessing every artifact, and targeting the probe at the suspicious cases reaches 0.95 against 0.66 for random sampling at the same budget. The model separates the crisis from teacher quality: the channel breaks as a structural property of substitutability regardless of how well a course is taught, though poor assignment design accelerates it, so the popular reduction to teacher incompetence is wrong about the cause and right only that bad design amplifies it. The equity costs of the second channel are real and the paper does not minimize them. What AI made expensive is exactly what the artifact was always a proxy for: the agency to explain, reproduce, modify, transfer, and defend the work. Ships a runnable simulation whose output carries every modelled number.
+status: published
+abstract: 'Generative AI broke an inference on which educational assessment depends. Take-home essays,
+  problem sets and coding assignments are proxies from which institutions infer a student''s competence,
+  and a good artifact can now be produced without that competence, so the problem concerns validity and
+  attribution more than rule-breaking. We model the artifact as a measurement channel from latent competence
+  to an observed score, with substitution by AI as a rational choice, over 8,000 simulated students. Validity,
+  the correlation between recorded score and true competence, falls from 0.90 under weak AI to 0.09 under
+  strong AI on a substitutable task, and crosses one half at a task substitutability of 0.66; low-substitutability
+  assessment such as supervised examination retains a validity of 0.95. Detection cannot restore the channel:
+  with a prevalence of deliberate substitution of 0.30, a false-positive rate of 0.08 and substituters
+  evading 70 percent of the time, a flagged student has substituted with probability 0.58, and precision
+  falls below one half once evasion exceeds 0.78. A verification probe (a short viva or a request to explain
+  or modify the work) measures agency directly and also deters substitution; sampling it on 32 percent
+  of students restores validity to 0.80 at 6.5 percent of the cost of securely assessing every artifact,
+  and at a 25 percent budget targeting probes at suspicious score gaps yields a validity of 0.95 against
+  0.66 for random sampling. The collapse follows from substitutability regardless of teaching quality,
+  although assignment design sets substitutability. Oral verification carries equity costs for anxious,
+  neurodivergent and non-native students.'
+web_blurb: AI breaks the inference from a good artifact to a competent student. A measurement model shows
+  artifact validity collapsing with task substitutability, AI detectors failing on base rates, and sampled
+  oral verification restoring validity at about 6.5 percent of full-review cost.
