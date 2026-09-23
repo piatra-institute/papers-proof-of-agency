@@ -1,0 +1,636 @@
+schema: 1
+coverage: reviewed
+reviewed_manuscript_sha256: 780b3126181460ff510069a120275fc4963327500eac34644802a90d8a9551f4
+claims:
+- id: abs-n
+  kind: computation
+  passage: We model the artifact as a measurement channel from latent competence to an observed score,
+    with substitution by AI as a rational choice, over 8,000 simulated students.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /params/n
+    reported: 8,000
+    units: students
+    conditions: model size
+    decimals: 0
+- id: abs-valid-weak
+  kind: computation
+  passage: Validity, the correlation between recorded score and true competence, falls from 0.90 under
+    weak AI to 0.09 under strong AI on a substitutable task, and crosses one half at a task substitutability
+    of 0.66; low-substitutability assessment such as supervised examination retains a validity of 0.95.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/validity_weak_ai
+    reported: '0.90'
+    units: correlation
+    conditions: 8,000 students, seed 80240, substitutability 0.85, no verification, q = 0.5
+    decimals: 2
+- id: abs-valid-strong
+  kind: computation
+  passage: Validity, the correlation between recorded score and true competence, falls from 0.90 under
+    weak AI to 0.09 under strong AI on a substitutable task, and crosses one half at a task substitutability
+    of 0.66; low-substitutability assessment such as supervised examination retains a validity of 0.95.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/validity_strong_ai
+    reported: '0.09'
+    units: correlation
+    conditions: 8,000 students, seed 80240, substitutability 0.85, no verification, q = 0.92
+    decimals: 2
+- id: abs-half-s
+  kind: computation
+  passage: Validity, the correlation between recorded score and true competence, falls from 0.90 under
+    weak AI to 0.09 under strong AI on a substitutable task, and crosses one half at a task substitutability
+    of 0.66; low-substitutability assessment such as supervised examination retains a validity of 0.95.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/half_validity_substitutability_exact
+    reported: '0.66'
+    units: substitutability
+    conditions: q = 0.92; bisection
+    decimals: 2
+- id: abs-low-s
+  kind: computation
+  passage: Validity, the correlation between recorded score and true competence, falls from 0.90 under
+    weak AI to 0.09 under strong AI on a substitutable task, and crosses one half at a task substitutability
+    of 0.66; low-substitutability assessment such as supervised examination retains a validity of 0.95.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/validity_low_substitutability_task
+    reported: '0.95'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.15
+    decimals: 2
+- id: abs-prec
+  kind: computation
+  passage: 'Detection cannot restore the channel: with a prevalence of deliberate substitution of 0.30,
+    a false-positive rate of 0.08 and substituters evading 70 percent of the time, a flagged student has
+    substituted with probability 0.58, and precision falls below one half once evasion exceeds 0.78.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/realistic_precision
+    reported: '0.58'
+    units: probability
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08, evasion 0.7'
+    decimals: 2
+- id: abs-evasion
+  kind: computation
+  passage: 'Detection cannot restore the channel: with a prevalence of deliberate substitution of 0.30,
+    a false-positive rate of 0.08 and substituters evading 70 percent of the time, a flagged student has
+    substituted with probability 0.58, and precision falls below one half once evasion exceeds 0.78.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/coin_flip_evasion_exact
+    reported: '0.78'
+    units: evasion rate
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08'
+    decimals: 2
+- id: abs-rate
+  kind: computation
+  passage: A verification probe (a short viva or a request to explain or modify the work) measures agency
+    directly and also deters substitution; sampling it on 32 percent of students restores validity to
+    0.80 at 6.5 percent of the cost of securely assessing every artifact, and at a 25 percent budget targeting
+    probes at suspicious score gaps yields a validity of 0.95 against 0.66 for random sampling.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_sampling_rate_fine
+    reported: '32'
+    units: percent of students
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; fine scan
+    decimals: 0
+    scale: 100
+- id: abs-valid
+  kind: computation
+  passage: A verification probe (a short viva or a request to explain or modify the work) measures agency
+    directly and also deters substitution; sampling it on 32 percent of students restores validity to
+    0.80 at 6.5 percent of the cost of securely assessing every artifact, and at a 25 percent budget targeting
+    probes at suspicious score gaps yields a validity of 0.95 against 0.66 for random sampling.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_validity_fine
+    reported: '0.80'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; fine scan
+    decimals: 2
+- id: abs-cost
+  kind: computation
+  passage: A verification probe (a short viva or a request to explain or modify the work) measures agency
+    directly and also deters substitution; sampling it on 32 percent of students restores validity to
+    0.80 at 6.5 percent of the cost of securely assessing every artifact, and at a 25 percent budget targeting
+    probes at suspicious score gaps yields a validity of 0.95 against 0.66 for random sampling.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_workload_vs_secure_all_pct
+    reported: '6.5'
+    units: percent of secure-all workload
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240
+    decimals: 1
+- id: abs-targeted
+  kind: computation
+  passage: A verification probe (a short viva or a request to explain or modify the work) measures agency
+    directly and also deters substitution; sampling it on 32 percent of students restores validity to
+    0.80 at 6.5 percent of the cost of securely assessing every artifact, and at a 25 percent budget targeting
+    probes at suspicious score gaps yields a validity of 0.95 against 0.66 for random sampling.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/validity_targeted_at_budget
+    reported: '0.95'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; 25 percent budget, targeted
+    decimals: 2
+- id: abs-random
+  kind: computation
+  passage: A verification probe (a short viva or a request to explain or modify the work) measures agency
+    directly and also deters substitution; sampling it on 32 percent of students restores validity to
+    0.80 at 6.5 percent of the cost of securely assessing every artifact, and at a 25 percent budget targeting
+    probes at suspicious score gaps yields a validity of 0.95 against 0.66 for random sampling.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/validity_random_at_budget
+    reported: '0.66'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; 25 percent budget, random
+    decimals: 2
+- id: param-noise
+  kind: computation
+  passage: An honest artifact scores $c$ plus measurement noise of standard deviation 0.07.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /params/noise
+    reported: '0.07'
+    units: score SD
+    conditions: model parameter
+    decimals: 2
+- id: param-learn
+  kind: computation
+  passage: The learning value is 0.7 times an individual motivation drawn from Beta(2, 2), and a failed
+    probe costs 1.2.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /params/learn
+    reported: '0.7'
+    units: utility
+    conditions: model parameter
+    decimals: 1
+- id: param-penalty
+  kind: computation
+  passage: The learning value is 0.7 times an individual motivation drawn from Beta(2, 2), and a failed
+    probe costs 1.2.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /params/viva_penalty
+    reported: '1.2'
+    units: utility
+    conditions: model parameter
+    decimals: 1
+- id: param-viva-time
+  kind: computation
+  passage: A verification probe sampled at rate $\phi$ records the sampled student's competence with half
+    the artifact noise; its cost is 5 minutes per probe against 25 minutes to assess one artifact securely.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /params/viva_time
+    reported: '5'
+    units: minutes
+    conditions: model parameter
+    decimals: 0
+- id: param-secure-time
+  kind: computation
+  passage: A verification probe sampled at rate $\phi$ records the sampled student's competence with half
+    the artifact noise; its cost is 5 minutes per probe against 25 minutes to assess one artifact securely.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /params/secure_time
+    reported: '25'
+    units: minutes
+    conditions: model parameter
+    decimals: 0
+- id: valid-weak
+  kind: computation
+  passage: With no verification, validity falls from 0.90 when AI is weak ($q = 0.5$) to 0.09 when AI
+    is strong ($q = 0.92$) on a task of substitutability 0.85, and half the class substitutes (Figure
+    1, left).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/validity_weak_ai
+    reported: '0.90'
+    units: correlation
+    conditions: 8,000 students, seed 80240, substitutability 0.85, no verification, q = 0.5
+    decimals: 2
+- id: valid-strong
+  kind: computation
+  passage: With no verification, validity falls from 0.90 when AI is weak ($q = 0.5$) to 0.09 when AI
+    is strong ($q = 0.92$) on a task of substitutability 0.85, and half the class substitutes (Figure
+    1, left).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/validity_strong_ai
+    reported: '0.09'
+    units: correlation
+    conditions: 8,000 students, seed 80240, substitutability 0.85, no verification, q = 0.92
+    decimals: 2
+- id: half-s
+  kind: computation
+  passage: Validity crosses one half at $s = 0.66$ (located by bisection; the 0.04 grid places it at 0.68)
+    and becomes negative, $-0.24$, at full substitutability, where the weakest students submit the highest-scoring
+    work.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/half_validity_substitutability_exact
+    reported: '0.66'
+    units: substitutability
+    conditions: q = 0.92; bisection
+    decimals: 2
+- id: half-s-grid
+  kind: computation
+  passage: Validity crosses one half at $s = 0.66$ (located by bisection; the 0.04 grid places it at 0.68)
+    and becomes negative, $-0.24$, at full substitutability, where the weakest students submit the highest-scoring
+    work.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/half_validity_substitutability_grid
+    reported: '0.68'
+    units: substitutability
+    conditions: q = 0.92; 0.04 grid
+    decimals: 2
+- id: valid-full-s
+  kind: computation
+  passage: Validity crosses one half at $s = 0.66$ (located by bisection; the 0.04 grid places it at 0.68)
+    and becomes negative, $-0.24$, at full substitutability, where the weakest students submit the highest-scoring
+    work.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/by_substitutability/25/validity
+    reported: '-0.24'
+    units: correlation
+    conditions: q = 0.92, substitutability 1
+    decimals: 2
+- id: valid-low-s
+  kind: computation
+  passage: Supervised written examinations, laboratory practicals, studio critiques and live defences
+    lie at low substitutability; at $s = 0.15$ validity remains 0.95, close to that of an honest artifact,
+    because AI cannot substitute for the student during the task.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/validity_low_substitutability_task
+    reported: '0.95'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.15
+    decimals: 2
+- id: naive-prec
+  kind: computation
+  passage: At a prevalence of deliberate substitution of 0.30, a detector with a true-positive rate of
+    0.85 and a false-positive rate of 0.08 has a precision of 0.82.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/by_evasion/0/precision
+    reported: '0.82'
+    units: probability
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08, no evasion'
+    decimals: 2
+- id: eff-tpr
+  kind: computation
+  passage: If substituters evade 70 percent of the time, the effective true-positive rate falls to 0.255,
+    and the probability that a flagged student substituted falls to 0.58.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/realistic_effective_tpr
+    reported: '0.255'
+    units: rate
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08, evasion 0.7'
+    decimals: 3
+- id: prec
+  kind: computation
+  passage: If substituters evade 70 percent of the time, the effective true-positive rate falls to 0.255,
+    and the probability that a flagged student substituted falls to 0.58.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/realistic_precision
+    reported: '0.58'
+    units: probability
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08, evasion 0.7'
+    decimals: 2
+- id: innocent-share
+  kind: computation
+  passage: At that operating point 42 percent of accusations fall on honest students, 0.73 innocent students
+    are accused for each substituter caught, and precision drops below one half once evasion exceeds 0.78
+    (Figure 2).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/share_of_flags_that_are_innocent
+    reported: '42'
+    units: percent of flags
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08, evasion 0.7'
+    decimals: 0
+    scale: 100
+- id: innocent-per-catch
+  kind: computation
+  passage: At that operating point 42 percent of accusations fall on honest students, 0.73 innocent students
+    are accused for each substituter caught, and precision drops below one half once evasion exceeds 0.78
+    (Figure 2).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/realistic_innocents_per_catch
+    reported: '0.73'
+    units: innocents per substituter caught
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08, evasion 0.7'
+    decimals: 2
+- id: evasion-threshold
+  kind: computation
+  passage: At that operating point 42 percent of accusations fall on honest students, 0.73 innocent students
+    are accused for each substituter caught, and precision drops below one half once evasion exceeds 0.78
+    (Figure 2).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /detection/coin_flip_evasion_exact
+    reported: '0.78'
+    units: evasion rate
+    conditions: 'closed-form detector arithmetic: prevalence 0.30, naive true-positive rate 0.85, false-positive
+      rate 0.08'
+    decimals: 2
+- id: knee-fine
+  kind: computation
+  passage: The smallest sampling rate that restores validity to 0.80 is $\phi = 0.323$ (a scan in steps
+    of 0.0005 with a fixed sampling mask; the 0.025 grid gives 0.325 and a validity of 0.81), at which
+    substitution falls from 0.50 to 0.06 (Figure 3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_sampling_rate_fine
+    reported: '0.323'
+    units: sampling rate
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; fine scan
+    decimals: 3
+- id: knee-grid
+  kind: computation
+  passage: The smallest sampling rate that restores validity to 0.80 is $\phi = 0.323$ (a scan in steps
+    of 0.0005 with a fixed sampling mask; the 0.025 grid gives 0.325 and a validity of 0.81), at which
+    substitution falls from 0.50 to 0.06 (Figure 3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_sampling_rate
+    reported: '0.325'
+    units: sampling rate
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; 0.025 grid
+    decimals: 3
+- id: knee-grid-valid
+  kind: computation
+  passage: The smallest sampling rate that restores validity to 0.80 is $\phi = 0.323$ (a scan in steps
+    of 0.0005 with a fixed sampling mask; the 0.025 grid gives 0.325 and a validity of 0.81), at which
+    substitution falls from 0.50 to 0.06 (Figure 3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_validity
+    reported: '0.81'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; 0.025 grid
+    decimals: 2
+- id: subst-before
+  kind: computation
+  passage: The smallest sampling rate that restores validity to 0.80 is $\phi = 0.323$ (a scan in steps
+    of 0.0005 with a fixed sampling mask; the 0.025 grid gives 0.325 and a validity of 0.81), at which
+    substitution falls from 0.50 to 0.06 (Figure 3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /collapse/substitution_strong_ai
+    reported: '0.50'
+    units: substitution rate
+    conditions: 8,000 students, seed 80240, substitutability 0.85, no verification, q = 0.92
+    decimals: 2
+- id: subst-after
+  kind: computation
+  passage: The smallest sampling rate that restores validity to 0.80 is $\phi = 0.323$ (a scan in steps
+    of 0.0005 with a fixed sampling mask; the 0.025 grid gives 0.325 and a validity of 0.81), at which
+    substitution falls from 0.50 to 0.06 (Figure 3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_substitution_rate_fine
+    reported: '0.06'
+    units: substitution rate
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; fine scan
+    decimals: 2
+- id: cost-rate
+  kind: computation
+  passage: A five-minute probe sampled on 32 percent of a class costs 6.5 percent of the time needed to
+    assess every artifact securely.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_sampling_rate_fine
+    reported: '32'
+    units: percent of students
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240
+    decimals: 0
+    scale: 100
+- id: cost
+  kind: computation
+  passage: A five-minute probe sampled on 32 percent of a class costs 6.5 percent of the time needed to
+    assess every artifact securely.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/knee_workload_vs_secure_all_pct
+    reported: '6.5'
+    units: percent
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240
+    decimals: 1
+- id: full-verification
+  kind: computation
+  passage: Validity reaches 0.80 at $\phi = 0.323$ (dotted), for 6.5 percent of the cost of securing every
+    artifact; full verification yields 0.99.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/validity_full_verification
+    reported: '0.99'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; sampling rate 1
+    decimals: 2
+- id: budget
+  kind: computation
+  passage: With a budget of probes for 25 percent of students, targeting the largest gaps yields a validity
+    of 0.95, against 0.66 for random sampling, because the probes fall where artifact and student diverge
+    most.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/budget_for_targeted_vs_random
+    reported: '25'
+    units: percent
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240
+    decimals: 0
+    scale: 100
+- id: targeted
+  kind: computation
+  passage: With a budget of probes for 25 percent of students, targeting the largest gaps yields a validity
+    of 0.95, against 0.66 for random sampling, because the probes fall where artifact and student diverge
+    most.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/validity_targeted_at_budget
+    reported: '0.95'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; targeted
+    decimals: 2
+- id: random
+  kind: computation
+  passage: With a budget of probes for 25 percent of students, targeting the largest gaps yields a validity
+    of 0.95, against 0.66 for random sampling, because the probes fall where artifact and student diverge
+    most.
+  evidence:
+    file: simulation/output/results.json
+    run_id: assessment-channel
+    pointer: /agency/validity_random_at_budget
+    reported: '0.66'
+    units: correlation
+    conditions: q = 0.92, substitutability 0.85, probe penalty 1.2, 5-minute probe vs 25-minute secure
+      assessment, seed 80240; random
+    decimals: 2
+- id: liang-nonnative
+  kind: source
+  passage: 'The false-positive rate applies to the honest majority, and it falls unevenly: non-native
+    English writers are flagged far more often [@liang2023].'
+  evidence:
+    citation_id: liang2023
+    locator: Summary
+    verified: true
+    verification_note: 'DOI 10.1016/j.patter.2023.100779; Crossref summary: GPT detectors frequently misclassify
+      non-native English writing as AI generated.'
+- id: detectors-evasion
+  kind: source
+  passage: The true-positive rate erodes because substituted text can be paraphrased, re-prompted and
+    passed through humanizing tools at little cost, and text from a determined substituter is hard to
+    detect at all [@sadasivan2023; @weberwulff2023].
+  evidence:
+    citation_id: sadasivan2023
+    locator: Abstract
+    verified: true
+    verification_note: 'arXiv DOI 10.48550/arXiv.2303.11156; abstract: recursive paraphrasing significantly
+      reduces detection rates across watermarking, neural, zero-shot and retrieval-based detectors while
+      only slightly degrading text quality.'
+- id: weberwulff-unreliable
+  kind: source
+  passage: The true-positive rate erodes because substituted text can be paraphrased, re-prompted and
+    passed through humanizing tools at little cost, and text from a determined substituter is hard to
+    detect at all [@sadasivan2023; @weberwulff2023].
+  evidence:
+    citation_id: weberwulff2023
+    locator: Abstract
+    verified: true
+    verification_note: 'DOI 10.1007/s40979-023-00146-z; Crossref abstract: 14 detection tools are neither
+      accurate nor reliable, and content obfuscation significantly worsens their performance.'
+- id: sotiriadou-authentic
+  kind: source
+  passage: Securing assessment in a digital setting depends on moving from inspection of products to observation
+    of process and agency [@dawson2021]; authentic assessment has been argued to protect integrity and
+    develop the capabilities employers value [@sotiriadou2020]; and the case for authentic and transfer-oriented
+    assessment on learning grounds is decades old [@gulikers2004; @boud2006; @perkins1992].
+  evidence:
+    citation_id: sotiriadou2020
+    locator: Abstract
+    verified: true
+    verification_note: 'DOI 10.1080/03075079.2019.1582015; Crossref abstract: scaffolded authentic assessments
+      culminating in interactive oral examinations help prevent academic misconduct and develop skills
+      that promote employability.'
+- id: validity-definition
+  kind: definition
+  passage: Validity is the correlation between the recorded score and $c$.
+  rationale: Operational definition of validity used for every result.
+- id: substitution-rule
+  kind: assumption
+  passage: Each student substitutes when the reward gain from a higher score exceeds the value of the
+    learning forgone plus the expected cost of failing a verification probe.
+  rationale: Deterministic threshold choice rule; deterrence results depend on the stipulated probe penalty
+    (Section 5).
+- id: illustrative
+  kind: assumption
+  passage: All magnitudes are illustrative.
+  rationale: Parameters are stipulated, not estimated for any course or detector.
+- id: inference-broken
+  kind: interpretation
+  passage: AI removes the middle premise.
+  rationale: 'Core framing: the failure is a loss of validity of the artifact as evidence, not a rule
+    violation.'
+- id: detection-structural
+  kind: interpretation
+  passage: The limitation is structural.
+  rationale: Follows from the base-rate arithmetic bound in Section 3.2.
+- id: deterrence-share
+  kind: interpretation
+  passage: Deterrence accounts for most of the gain, and direct measurement of the sampled students for
+    the rest.
+  rationale: Interpretation of the fall in substitution from 0.50 to 0.06 at the sampling knee alongside
+    direct measurement of the sampled students.
+- id: teaching-quality
+  kind: interpretation
+  passage: The attribution of the crisis to teacher incompetence is therefore mistaken about its cause.
+  rationale: Teaching quality is not a variable in the collapse, which depends only on substitutability
+    and AI capability.
+- id: equity-costs
+  kind: normative
+  passage: The move from artifact to agency buys validity at a cost that falls disproportionately on students
+    who already bear the most.
+  rationale: Normative caution on the distribution of verification costs.
+- id: scope
+  kind: interpretation
+  passage: The model makes no claim that AI harms education.
+  rationale: Scope limit on the argument.
+runs:
+- id: assessment-channel
+  required: true
+  record: verification/assessment-channel.json

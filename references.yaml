@@ -1,0 +1,250 @@
+# CSL references with stable IDs; cite with Pandoc [@id] syntax.
+# Migrated from the legacy inline bibliography. Entries with a DOI were resolved through doi.org
+# content negotiation (CSL-JSON) and checked for year and title; others were matched in Crossref
+# or entered by hand. Provenance per entry is in sources.md.
+references:
+- id: arrow1973
+  type: article-journal
+  title: Higher Education as a Filter
+  author:
+  - given: Kenneth J.
+    family: Arrow
+  container-title: Journal of Public Economics
+  volume: '2'
+  issue: '3'
+  page: 193-216
+  DOI: 10.1016/0047-2727(73)90013-3
+  issued:
+    date-parts:
+    - - 1973
+- id: boud2006
+  type: article-journal
+  title: Aligning Assessment with Long-Term Learning
+  author:
+  - given: David
+    family: Boud
+  - given: Nancy
+    family: Falchikov
+  container-title: Assessment & Evaluation in Higher Education
+  volume: '31'
+  issue: '4'
+  page: 399-413
+  DOI: 10.1080/02602930600679050
+  issued:
+    date-parts:
+    - - 2006
+- id: caplan2018
+  type: book
+  title: 'The Case Against Education: Why the Education System Is a Waste of Time and Money'
+  author:
+  - given: Bryan
+    family: Caplan
+  publisher: Princeton University Press
+  DOI: 10.23943/9781400889327
+  issued:
+    date-parts:
+    - - 2018
+  publisher-place: Princeton, NJ
+- id: cotton2024
+  type: article-journal
+  title: 'Chatting and Cheating: Ensuring Academic Integrity in the Era of ChatGPT'
+  author:
+  - given: Debby R. E.
+    family: Cotton
+  - given: Peter A.
+    family: Cotton
+  - given: J. Reuben
+    family: Shipway
+  container-title: Innovations in Education and Teaching International
+  volume: '61'
+  issue: '2'
+  page: 228-239
+  DOI: 10.1080/14703297.2023.2190148
+  issued:
+    date-parts:
+    - - 2024
+- id: dawson2021
+  type: book
+  title: 'Defending Assessment Security in a Digital World: Preventing E-Cheating and Supporting Academic
+    Integrity in Higher Education'
+  author:
+  - given: Phillip
+    family: Dawson
+  publisher: Routledge
+  DOI: 10.4324/9780429324178
+  issued:
+    date-parts:
+    - - 2021
+  publisher-place: London
+- id: gulikers2004
+  type: article-journal
+  title: A five-dimensional framework for authentic assessment
+  author:
+  - given: Judith T. M.
+    family: Gulikers
+  - given: Theo J.
+    family: Bastiaens
+  - given: Paul A.
+    family: Kirschner
+  container-title: Educational Technology Research and Development
+  volume: '52'
+  issue: '3'
+  page: 67-86
+  DOI: 10.1007/bf02504676
+  issued:
+    date-parts:
+    - - 2004
+- id: liang2023
+  type: article-journal
+  title: GPT detectors are biased against non-native English writers
+  author:
+  - given: Weixin
+    family: Liang
+  - given: Mert
+    family: Yuksekgonul
+  - given: Yining
+    family: Mao
+  - given: Eric
+    family: Wu
+  - given: James
+    family: Zou
+  container-title: Patterns
+  volume: '4'
+  issue: '7'
+  page: '100779'
+  DOI: 10.1016/j.patter.2023.100779
+  issued:
+    date-parts:
+    - - 2023
+- id: mccabe2001
+  type: article-journal
+  title: 'Cheating in Academic Institutions: A Decade of Research'
+  author:
+  - given: Donald L.
+    family: McCabe
+  - given: Linda Klebe
+    family: Treviño
+  - given: Kenneth D.
+    family: Butterfield
+  container-title: Ethics & Behavior
+  volume: '11'
+  issue: '3'
+  page: 219-232
+  DOI: 10.1207/s15327019eb1103_2
+  issued:
+    date-parts:
+    - - 2001
+- id: messick1989
+  type: chapter
+  title: Validity
+  author:
+  - family: Messick
+    given: Samuel
+  editor:
+  - family: Linn
+    given: Robert L.
+  container-title: Educational Measurement
+  edition: '3'
+  page: 13-103
+  publisher: American Council on Education and Macmillan
+  publisher-place: New York
+  issued:
+    date-parts:
+    - - 1989
+- id: perkins1992
+  type: chapter
+  title: Transfer of Learning
+  author:
+  - family: Perkins
+    given: David N.
+  - family: Salomon
+    given: Gavriel
+  container-title: International Encyclopedia of Education
+  edition: '2'
+  publisher: Pergamon Press
+  publisher-place: Oxford
+  issued:
+    date-parts:
+    - - 1992
+- id: sadasivan2023
+  type: article
+  title: Can AI-Generated Text Be Reliably Detected?
+  author:
+  - family: Sadasivan
+    given: Vinu Sankar
+  - family: Kumar
+    given: Aounon
+  - family: Balasubramanian
+    given: Sriram
+  - family: Wang
+    given: Wenxiao
+  - family: Feizi
+    given: Soheil
+  publisher: arXiv
+  DOI: 10.48550/arXiv.2303.11156
+  issued:
+    date-parts:
+    - - 2023
+  number: arXiv:2303.11156
+- id: sotiriadou2020
+  type: article-journal
+  title: The role of authentic assessment to preserve academic integrity and promote skill development
+    and employability
+  author:
+  - given: Popi
+    family: Sotiriadou
+  - given: Danielle
+    family: Logan
+  - given: Amanda
+    family: Daly
+  - given: Ross
+    family: Guest
+  container-title: Studies in Higher Education
+  volume: '45'
+  issue: '11'
+  page: 2132-2148
+  DOI: 10.1080/03075079.2019.1582015
+  issued:
+    date-parts:
+    - - 2020
+- id: spence1973
+  type: article-journal
+  title: Job Market Signaling
+  author:
+  - given: Michael
+    family: Spence
+  container-title: Quarterly Journal of Economics
+  volume: '87'
+  issue: '3'
+  page: 355-374
+  DOI: 10.2307/1882010
+  issued:
+    date-parts:
+    - - 1973
+- id: weberwulff2023
+  type: article-journal
+  title: Testing of detection tools for AI-generated text
+  author:
+  - given: Debora
+    family: Weber-Wulff
+  - given: Alla
+    family: Anohina-Naumeca
+  - given: Sonja
+    family: Bjelobaba
+  - given: Tomáš
+    family: Foltýnek
+  - given: Jean
+    family: Guerrero-Dib
+  - given: Olumide
+    family: Popoola
+  - given: Petr
+    family: Šigut
+  - given: Lorna
+    family: Waddington
+  container-title: International Journal for Educational Integrity
+  volume: '19'
+  DOI: 10.1007/s40979-023-00146-z
+  issued:
+    date-parts:
+    - - 2023
+  page: '26'

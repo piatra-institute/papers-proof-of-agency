@@ -1,5 +1,5 @@
 {
-  "pdf_sha256": "d4bbf43c43cad6dd88e4869a07c5b33e8b42d4665434816403624b7b9447ccfc",
+  "pdf_sha256": "f3dce389a15c1edb0e1ee29f9bc40d44c4452ddd0fedac24fc689287de769bd8",
   "page_count": 9,
   "pages_inspected": [
     1,
@@ -13,5 +13,5 @@
     9
   ],
   "all_pages_inspected": true,
-  "notes": "All 9 pages inspected after the prose revision; figure titles replaced with descriptive ones and the exact crossings marked on each figure. Metadata-only rebuild: the web blurb in metadata.yaml, a hashed build input, changed, so the PDF was re-rendered (574048fafdb2 to d4bbf43c43ca); the rendered text is byte-for-byte identical and no page was re-inspected."
+  "notes": "All 9 pages inspected after the migration; citations and the citeproc reference list render correctly, no unresolved keys. Metadata-only rebuild: the web blurb in metadata.yaml, a hashed build input, changed, so the PDF was re-rendered (0ad0d3553b2d to f3dce389a15c); the rendered text is byte-for-byte identical and no page was re-inspected."
 }

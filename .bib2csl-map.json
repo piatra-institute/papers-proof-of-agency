@@ -1,0 +1,153 @@
+[
+ {
+  "id": "arrow1973",
+  "families": [
+   "Arrow"
+  ],
+  "authors_text": "Arrow, K. J.",
+  "year": "1973",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "boud2006",
+  "families": [
+   "Boud",
+   "Falchikov"
+  ],
+  "authors_text": "Boud, D., and Falchikov, N.",
+  "year": "2006",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "caplan2018",
+  "families": [
+   "Caplan"
+  ],
+  "authors_text": "Caplan, B.",
+  "year": "2018",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "cotton2024",
+  "families": [
+   "Cotton",
+   "Cotton",
+   "Shipway"
+  ],
+  "authors_text": "Cotton, D. R. E., Cotton, P. A., and Shipway, J. R.",
+  "year": "2024",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "dawson2021",
+  "families": [
+   "Dawson"
+  ],
+  "authors_text": "Dawson, P.",
+  "year": "2021",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "gulikers2004",
+  "families": [
+   "Gulikers",
+   "Bastiaens",
+   "Kirschner"
+  ],
+  "authors_text": "Gulikers, J. T. M., Bastiaens, T. J., and Kirschner, P. A.",
+  "year": "2004",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "liang2023",
+  "families": [
+   "Liang",
+   "Yuksekgonul",
+   "Mao",
+   "Wu",
+   "Zou"
+  ],
+  "authors_text": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., and Zou, J.",
+  "year": "2023",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "mccabe2001",
+  "families": [
+   "McCabe",
+   "Treviño",
+   "Butterfield"
+  ],
+  "authors_text": "McCabe, D. L., Treviño, L. K., and Butterfield, K. D.",
+  "year": "2001",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "messick1989",
+  "families": [
+   "Messick"
+  ],
+  "authors_text": "Messick, S.",
+  "year": "1989",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "perkins1992",
+  "families": [
+   "Perkins",
+   "Salomon"
+  ],
+  "authors_text": "Perkins, D. N., and Salomon, G.",
+  "year": "1992",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "sadasivan2023",
+  "families": [
+   "Sadasivan",
+   "Kumar",
+   "Balasubramanian",
+   "Wang",
+   "Feizi"
+  ],
+  "authors_text": "Sadasivan, V. S., Kumar, A., Balasubramanian, S., Wang, W., and Feizi, S.",
+  "year": "2023",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "sotiriadou2020",
+  "families": [
+   "Sotiriadou",
+   "Logan",
+   "Daly",
+   "Guest"
+  ],
+  "authors_text": "Sotiriadou, P., Logan, D., Daly, A., and Guest, R.",
+  "year": "2020",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "spence1973",
+  "families": [
+   "Spence"
+  ],
+  "authors_text": "Spence, M.",
+  "year": "1973",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "weberwulff2023",
+  "families": [
+   "Weber-Wulff",
+   "Anohina-Naumeca",
+   "Bjelobaba",
+   "Foltýnek",
+   "Guerrero-Dib",
+   "Popoola",
+   "Waddington"
+  ],
+  "authors_text": "Weber-Wulff, D., Anohina-Naumeca, A., Bjelobaba, S., Foltýnek, T., Guerrero-Dib, J., Popoola, O., Šigut, P., and Waddington, L.",
+  "year": "2023",
+  "status": "VERIFIED-CROSSREF"
+ }
+]

@@ -2,6 +2,16 @@
 
 Dated log of editorial passes and verification runs. Newest first.
 
+## 2026-09-23 — structured-evidence migration
+
+Structured-evidence migration (references and claims).
+- references.yaml: 14 CSL entries. 12 resolved through Crossref, doi.org or the arXiv DOI registry and checked for year, title and authors (cotton2024, sotiriadou2020 and dawson2021 keep the year of the cited issue or imprint); 2 entered by hand (messick1989 and perkins1992, book chapters without DOI records). The one mixed citation group (Sadasivan et al.; Weber-Wulff et al.) converted by hand.
+- Corrections: none to the manuscript; bibliographic details completed (Spence pages 355-374, Weber-Wulff et al. article number 26, full author names).
+- claims.yaml: 53 claims (40 computation, 5 interpretation, 4 source, 2 assumption, 1 definition, 1 normative). Every model number in the abstract and Sections 2-3 is bound to simulation/output/results.json, including stipulated parameters. Source claims checked against abstracts: Liang et al. (non-native writers misclassified), Sadasivan et al. (paraphrasing defeats detectors), Weber-Wulff et al. (tools neither accurate nor reliable), Sotiriadou et al. (interactive orals prevent misconduct).
+- Not verified, left unbound: Cotton et al. on assessment redesign (abstract discusses policy, training and detection); McCabe et al. on incentive-sensitive cheating (abstract emphasises contextual factors); Dawson, Gulikers et al., Boud and Falchikov, Perkins and Salomon, Messick, Spence, Arrow, Caplan (books, chapters or claims not stated in the abstracts).
+- Run: assessment-channel (uv run python run_all.py, seed 80240), reproduced results.json byte-identically; receipt verification/assessment-channel.json.
+- metadata claims_target: claim-ledger.
+
 ## 2026-09-23 — prose revision
 
 Prose rewritten against the house standards. Headings: 1. Introduction; 2. Model (new); 3. Results (3.1 Collapse of artifact validity; 3.2 Bayesian limits of detection; 3.3 Verification as a second channel; 3.4 Teaching quality and assignment design); 4. Equity costs of verification; 5. Limitations; 6. Conclusion; Reproducibility (new). Tics: "rather than" 16 -> 0, inline ", not X" 6 -> 0, negate-pivots 2 -> 0, "not X but Y" 5 -> 0, "this paper" 4 -> 0.

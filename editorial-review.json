@@ -1,10 +1,10 @@
 {
-  "manuscript_sha256": "8babb6fcda1b4d1decc6e4c50bea29b8923ccaad1debd8eedacdd173eaa3e094",
+  "manuscript_sha256": "780b3126181460ff510069a120275fc4963327500eac34644802a90d8a9551f4",
   "full_read": true,
   "argument_review": true,
   "structure_review": true,
   "voice_review": true,
   "source_review": true,
   "final_read": true,
-  "notes": "Prose revision: descriptive headings (Model, Results subsections, Equity costs of verification, Limitations, Conclusion, Reproducibility); self-reference, reflexive contrasts and aphoristic closers removed; model parameters stated in a Model section; abstract cut from ~470 to 254 words; three grid-derived numbers and one unsupported comparison corrected."
+  "notes": "Structured-evidence migration: inline bibliography converted to references.yaml (CSL) with Pandoc [@id] citations; claims.yaml ledger and execution receipt added; prose unchanged."
 }

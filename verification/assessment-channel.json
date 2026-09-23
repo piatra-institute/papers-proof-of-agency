@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "assessment-channel",
+  "started": "2026-09-23T03:50:29.581757+00:00",
+  "finished": "2026-09-23T03:50:30.429221+00:00",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "run_all.py"
+  ],
+  "cwd": "simulation",
+  "runtime": {
+    "scope": "recorder",
+    "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "platform": "macOS-15.1-arm64-arm-64bit"
+  },
+  "execution_result": null,
+  "execution": {
+    "status": "PASS",
+    "exit_code": 0,
+    "detail": "command completed"
+  },
+  "input_scope": "execution-v1",
+  "additional_inputs": [],
+  "inputs": {
+    "simulation/analyses.py": "98fad7380eda9a7cfae66f1567d40d21c349417347db6fd2ebebec0222ce7898",
+    "simulation/figures.py": "1c91fab5a86b313d3f6ce2669f5cf92b86fb91c4a1a1f40fceedee53880aa932",
+    "simulation/pyproject.toml": "df349954efbd9cbeefe478d02f18f553ae162a648da89a0ff3cf1f5a3aaf6e5f",
+    "simulation/run_all.py": "b0c54b29f040fe7c06f20922ef7f3825d636cbfd71008ccf0da1e6f24a2c06af",
+    "simulation/uv.lock": "6131ac812f4a165f8eb96edc73a79e40085bd7067a0245ae86219a7b996b3f93"
+  },
+  "artifacts": {
+    "simulation/output/results.json": "a24284551c97fde20662ad8c8ed357fdee25825c42944f3f3bfe417317915fdf"
+  }
+}

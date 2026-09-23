@@ -31,3 +31,7 @@ Sotiriadou, P., Logan, D., Daly, A., and Guest, R. (2020). The role of authentic
 Spence, M. (1973). Job market signaling. *Quarterly Journal of Economics*, 87(3), 355–374. — the signaling theory of credentials.
 
 Weber-Wulff, D., Anohina-Naumeca, A., Bjelobaba, S., Foltýnek, T., Guerrero-Dib, J., Popoola, O., Šigut, P., and Waddington, L. (2023). Testing of detection tools for AI-generated text. *International Journal for Educational Integrity*, 19, 26. — independent finding that detectors are unreliable.
+
+## Structured bibliography (2026-09-23)
+
+The inline reference list was migrated to references.yaml (CSL) and in-text citations to Pandoc [@id] syntax. Journal articles, books and the arXiv preprint with DOIs were resolved through Crossref and doi.org and checked for year, title and authors; cotton2024 and sotiriadou2020 keep the year of the cited issue (their DOI records carry the 2023 and 2019 online dates) and dawson2021 keeps its 2021 imprint (the Routledge DOI record is dated 2020). Entered by hand: messick1989 (chapter in Linn, ed., Educational Measurement, 3rd ed.) and perkins1992 (chapter in the International Encyclopedia of Education, 2nd ed.), which have no DOI records. Source claims in claims.yaml were checked against Crossref and arXiv abstracts.
